@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://koggesound.ob5.dev/sitemap.xml
+Sitemap: https://koggesound.ob5.de/sitemap.xml
